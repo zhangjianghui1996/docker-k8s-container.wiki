@@ -32,6 +32,18 @@ ubuntu: ubuntu 镜像。
 进入一个容器：docker exec -it container-id /bin/bash
 
 
+cluster 集群 一个集群
+node 物理机
+pod 
+docker 容器
+K8s创建configMap:
+ 基于文件：
+1.touch remind-config
+2.把要配置成configMap的数据放入remind-config
+3.执行命令：kubectl create cm remind-config  --from-file=application.properties=./remind-config
+
+
+
 
 
 
