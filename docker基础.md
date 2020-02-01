@@ -38,6 +38,10 @@ ubuntu: ubuntu 镜像。
 * 重启容器：docker restart container-id  
 * 删除容器：docker rm container-id  
 * 进去容器内部进行操作：docker exec -it container-id /bin/bash  
+* 其他命令：  
+![docker_cmd](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/docker_cmd.png)  
+
+
 
 
 
