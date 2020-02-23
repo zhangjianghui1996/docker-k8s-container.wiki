@@ -39,11 +39,16 @@ Dockerfile
 `#端口  `  
 `EXPOSE 8080  `  
 `#START 命令  `  
-`CMD $CATALINA_HOME/bin/startup.sh && tail -F $CATALINA_HOME/logs/catalina.out `   
+`CMD $CATALINA_HOME/bin/startup.sh && tail -F $CATALINA_HOME/logs/catalina.out `
+
+* 注意：   
+CMD和ENTRYPOINT都存在时，CMD的指令变成了ENTRYPOINT的参数，并且此CMD提供的参数会被 docker run 后面的命令覆盖
+ENTRYPOINT ["echo","hello","i am"]
+CMD ["docker"]   
 
 4. Dockerfile运行  
 * 生成镜像  
-`docker build -t `
+`docker build -t 镜像名 `
 * 启动镜像  
 `docker run -d --name tomcat `  
 docker ps |grep 容器名  
@@ -51,5 +56,5 @@ docker ps |grep 容器名
 `docker exec -it 容器id/容器名 bash`
 
 * 挂载 VOLUME   
-将容器内产生的log和数据，挂载到宿主机上，保存log，防止丢失
-
+将容器内产生的log和数据，挂载到宿主机上，保存log，防止丢失  
+`docker run -d --name tomcat8 -h tomcat8 -p 42000:8080 -v /home/admin/opt/tomcat/webapps:/opt/apache-tomcat-8.5.43/webapps tomcat8-jdk8`
