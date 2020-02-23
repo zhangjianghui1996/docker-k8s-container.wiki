@@ -11,7 +11,7 @@ windows版；
 
 1. 示例：  
 docker-compose.yml  
-
+![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/compose_yaml.png)
 
 2. 基本命令
 * docker-compose up  启动所有服务
