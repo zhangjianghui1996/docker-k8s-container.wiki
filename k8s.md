@@ -20,6 +20,12 @@ pod要能够相互通信，k8s集群必须掌握pod网络，fannel是其中一�
 每个node都会运行kube-proxy服务，外界通过service访问pod，kube-proxy负责将降访问service的TCP/UDP数据流转发到后端的容器。如果有多个副本，kube-proxy会实现负载均衡。
 * 3.pod网络  
 pod能能够互相通信，k8s集群必须部署pod网络，flannel是其中一个可以选择的方案
+
+
+## 基本概念
+* Pod:  
+Pod是k8s应用程序的基本执行单元。是k8s的模型系统中可创建和部署的最小最简单的单元。kubernetes对象模型中最小的可部署的对象。一个Pod封装了一个应用程序的容器（有些情况是多个容器），存储资源，一个唯一的网络IP，和控制容器如何运行的选项。一个Pod中的所有容器共享同一个网络命名空间，包括IP地址和网络端口， 
+
 ## RC(Deployment)
 Replication Controller为Kubernetes的一个核心内容，应用托管到Kubernetes之后，需要保证应用能够持续的运行，Replication Controller就是这个保证的key，主要的功能如下：
 * 1：确保pod数量：它会确保Kubernetes中有指定数量的Pod在运行。如果少于指定数量的pod，Replication Controller会创建新的，反之则会删除掉多余的以保证Pod数量不变。  
@@ -27,6 +33,8 @@ Replication Controller为Kubernetes的一个核心内容，应用托管到Kubern
 弹性伸缩 ：在业务高峰或者低峰期的时候，可以通过Replication Controller动态的调整pod的数量来提高资源的利用率。同时，配置相应的监控功能（Hroizontal Pod Autoscaler），会定时自动从监控平台获取Replication Controller关联pod的整体资源使用情况，做到自动伸缩。  
 * 3：滚动升级：滚动升级为一种平滑的升级方式，通过逐步替换的策略，保证整体系统的稳定，在初始化升级的时候就可以及时发现和解决问题，避免问题不断扩大。  
 tomcat-rc.yaml
+
+ 
 
 
 
