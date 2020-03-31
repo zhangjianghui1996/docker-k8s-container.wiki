@@ -10,3 +10,6 @@ PersistentVolumeClaim(PVC) : 用户对存储的需求，可类比pod，pod消费
 1. PV概念  
 一个PV是集群中存储的一部分，被管理者提供或者由Storage Class动态提供。它是集群中的一种资源，就像node也是集群中的资源一样。PV是卷插件，就像卷集一样，但是它独立于任何使用它的pod，并且有自己的生命周期。  
 PVC是使用者发起的对存储的请求。它跟Pod类似，Pod消耗node资源，PVC消耗PV资源。可以请求特定的大小和访问模式。  
+![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/Voume.png)
+![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/pvyaml.png)
+![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/pvcyaml.png)
