@@ -22,6 +22,6 @@ kubectl create -f tc-db-pvc-1001
 kubectl get pv  
 kubectl get pvc  
 
-![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/Voume.png)
+![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/Volume.png)
 ![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/pvyaml.png)
 ![](https://raw.githubusercontent.com/wiki/zhangjianghui1996/docker-k8s-container/pvcyaml.png)
